@@ -21,7 +21,6 @@ import shutil
 
 from qgis.core import QgsApplication, QgsProcessingModelAlgorithm, Qgis
 
-from processing.modeler.ModelerUtils import ModelerUtils
 from .processing.etl_load_provider import ETLLoadAlgorithmProvider
 
 
